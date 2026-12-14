@@ -1,0 +1,13 @@
+{
+  "name": "shimokitazawa-theme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shimokitazawa color theme for VS Code and Zed, inspired by the iconic 4-color palette.",
+  "scripts": {
+    "build": "node src/build.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}

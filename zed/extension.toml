@@ -1,0 +1,7 @@
+id = "shimokitazawa"
+name = "Shimokitazawa Theme"
+version = "1.0.0"
+schema_version = 1
+authors = ["Shimokitazawa Theme Contributors"]
+description = "A muted, modern Dark & Light color theme inspired by the iconic 4-color palette (#3E343F, #A1736B, #979F9B, #C9BFB6)."
+repository = "https://github.com/your-username/shimokitazawa"

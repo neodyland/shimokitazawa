@@ -1,0 +1,35 @@
+{
+  "name": "shimokitazawa-theme",
+  "displayName": "Shimokitazawa Theme",
+  "description": "A muted, modern Dark & Light color theme inspired by the iconic 4-color palette (#3E343F, #A1736B, #979F9B, #C9BFB6).",
+  "version": "1.0.0",
+  "publisher": "shimokitazawa",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "shimokitazawa",
+    "dark",
+    "light",
+    "muted"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Shimokitazawa Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shimokitazawa-dark-color-theme.json"
+      },
+      {
+        "label": "Shimokitazawa Light",
+        "uiTheme": "vs",
+        "path": "./themes/shimokitazawa-light-color-theme.json"
+      }
+    ]
+  }
+}
